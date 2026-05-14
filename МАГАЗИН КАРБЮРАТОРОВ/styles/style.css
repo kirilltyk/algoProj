@@ -1,0 +1,46 @@
+header {
+    text-align: center;
+    font-weight: bold;
+    font-size: 25px;
+    background-color: rgb(255, 200, 0);
+    padding: 20px;
+}
+
+body{
+    margin: 0;
+    font-family: Bradley Hand, cursive;
+}
+
+#catalog {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+}
+
+.prod {
+    width: 300px;
+    height: 500px;
+    border: 2px solid black;
+    border-radius: 20px;
+    text-align: center;
+    padding: 12px;
+    margin: 12px;
+    margin-top: 30px;
+}
+img{
+    width: 300px;
+
+}
+
+button{
+    border: none;
+    background-color: rgb(255, 200, 0);
+    color:rgb(54, 54, 54);
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius:10px;
+    font-family: Bradley Hand, cursive;
+    margin-top: 20px;
+}
